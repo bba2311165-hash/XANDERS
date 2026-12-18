@@ -1,0 +1,6 @@
+{
+  "name": "Xanders Café Karachi",
+  "description": "Online food ordering platform and staff order management dashboard for Xanders Café in Karachi, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
